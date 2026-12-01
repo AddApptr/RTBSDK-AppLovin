@@ -14,7 +14,7 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/AddApptr/RTBSDK.git", exact: "1.12.0-beta2"),
+        .package(url: "https://github.com/AddApptr/RTBSDK.git", exact: "1.12.0"),
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", .upToNextMinor(from: "13.5.1")),
     ],
     targets: [
@@ -31,8 +31,8 @@ let package = Package(
         // Mark: Binary Targets
         .binaryTarget(
             name: "GraviteRTBAppLovinMediationAdapter",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/rtbsdk/ios/spm/1.12.0-beta2/GraviteRTBAppLovinMediationAdapter.zip",
-            checksum: "5227f5a1592d9432db9b93c6548c4b0de2760ade0a31a288d8d33e2bed690c87"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/rtbsdk/ios/spm/1.12.0/GraviteRTBAppLovinMediationAdapter.zip",
+            checksum: "2d6716223c3dc7ef2941728ce3068dc264cab88159a2d0c2fea62b84d76bc338"
         ),
     ]
 )
